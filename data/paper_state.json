@@ -577,7 +577,7 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "NET": {
       "date": "2026-10-28T16:55:00+00:00",
@@ -695,7 +695,7 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "BAC": {
       "date": "2026-10-28T15:25:00+00:00",
@@ -739,7 +739,7 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "JNJ": {
       "date": "2026-10-28T15:45:00+00:00",
@@ -765,7 +765,7 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "CVX": {
       "date": "2026-10-28T16:05:00+00:00",
@@ -779,7 +779,7 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "DE": {
       "date": "2026-10-28T16:05:00+00:00",
@@ -894,8 +894,8 @@
     "2026-12-04T20:00:00+00:00 AVGO closed stop",
     "2026-12-04T20:00:00+00:00 MU closed stop"
   ],
-  "updated_utc": "2026-12-07T20:49:00.537205+00:00",
-  "model": "Educational intraday 5-minute paper simulator; Twelve Data US limited-venue feed and optional licensed UK intraday feed, plus indicative forex mid prices. Proxy fills at observed candle closes; no live broker execution.",
+  "updated_utc": "2026-12-07T21:00:05.073812+00:00",
+  "model": "TradeLab paper simulator on standby. US shares require the US open; UK entries require an explicitly enabled licensed live UK feed.",
   "assumptions": {
     "usd_per_gbp_fixed": 1.33,
     "max_risk_gbp": 25.0,
@@ -976,8 +976,8 @@
     "INO": 1793738700
   },
   "run_event": "watchdog",
-  "run_id": "47915713723",
-  "market_session_open": true,
+  "run_id": "47917781289",
+  "market_session_open": false,
   "scan_diagnostics": {
     "utc": "2026-12-07T20:49:00.537205+00:00",
     "universe_size": 18,
@@ -4652,9 +4652,9 @@
     "BP."
   ],
   "uk_research_status": "watchlist_only_no_verified_free_live_intraday_feed",
-  "us_market_session_open": true,
+  "us_market_session_open": false,
   "uk_market_session_open": false,
-  "forex_session_open": true,
+  "forex_session_open": false,
   "risk_status": {
     "date_us": "2026-12-07",
     "daily_realized_pnl_gbp": 0,
@@ -4710,7 +4710,7 @@
     "sizing_mode": "fixed_notional_skip_if_underfunded",
     "gold_strategy": "NY_0930_ORB_5M_WITH_EURUSD_DIRECTION_FILTER",
     "gold_macro_coverage": "EURUSD_PROXY_ONLY_NO_NEWS_OR_REAL_YIELD_FEED",
-    "gold_status": "entries_paused"
+    "gold_status": "outside_us_session_or_no_data_key"
   },
   "user_paper_request": {
     "ticker": "INO",
