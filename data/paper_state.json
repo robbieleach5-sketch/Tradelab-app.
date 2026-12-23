@@ -708,20 +708,20 @@
   "errors": {},
   "quotes": {
     "TSLA": {
-      "date": "2026-12-23T20:05:00+00:00",
-      "close_usd": 392.96,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 393.61,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": false
+      "is_fresh": true
     },
     "NVDA": {
-      "date": "2026-12-23T20:05:00+00:00",
-      "close_usd": 139.72,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 139.37,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": false
+      "is_fresh": true
     },
     "AAPL": {
       "date": "2026-12-23T20:15:00+00:00",
@@ -729,11 +729,11 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "MSFT": {
-      "date": "2026-12-23T20:30:00+00:00",
-      "close_usd": 458.92,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 458.725,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
@@ -745,7 +745,7 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "GOOGL": {
       "date": "2026-10-28T16:40:00+00:00",
@@ -767,11 +767,11 @@
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": true
+      "is_fresh": false
     },
     "AMD": {
-      "date": "2026-12-23T20:30:00+00:00",
-      "close_usd": 481.27,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 481.085,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
@@ -1014,12 +1014,12 @@
       "is_fresh": false
     },
     "COST": {
-      "date": "2026-12-23T19:45:00+00:00",
-      "close_usd": 1047.19,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 1047.93,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": false
+      "is_fresh": true
     },
     "SPY": {
       "date": "2026-10-28T16:20:00+00:00",
@@ -1040,16 +1040,16 @@
       "is_fresh": false
     },
     "GBP/USD": {
-      "date": "2026-12-23T20:30:00+00:00",
-      "close_usd": 1.27545,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 1.27521,
       "currency": "USD",
       "asset_class": "forex",
       "source": "Twelve Data 5-minute forex (indicative mid)",
       "is_fresh": true
     },
     "EUR/USD": {
-      "date": "2026-12-23T20:30:00+00:00",
-      "close_usd": 1.06785,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 1.06766,
       "currency": "USD",
       "asset_class": "forex",
       "source": "Twelve Data 5-minute forex (indicative mid)",
@@ -1064,8 +1064,8 @@
       "is_fresh": false
     },
     "XAU/USD": {
-      "date": "2026-12-23T20:30:00+00:00",
-      "close_usd": 3620.4633,
+      "date": "2026-12-23T20:40:00+00:00",
+      "close_usd": 3615.7765,
       "currency": "USD",
       "asset_class": "commodity",
       "source": "Twelve Data spot gold (indicative, not broker CFD)",
@@ -1114,7 +1114,7 @@
     "2026-12-23T19:55:00+00:00 AMD opened virtual long (5m)",
     "2026-12-23T20:05:00+00:00 MSFT opened virtual long (5m)"
   ],
-  "updated_utc": "2026-12-23T20:36:35.882958+00:00",
+  "updated_utc": "2026-12-23T20:47:59.559547+00:00",
   "model": "Educational intraday 5-minute paper simulator; Twelve Data US limited-venue feed and optional licensed UK intraday feed, plus indicative forex mid prices. Proxy fills at observed candle closes; no live broker execution.",
   "assumptions": {
     "usd_per_gbp_fixed": 1.33,
@@ -1158,19 +1158,19 @@
     "KLAC": 1793127600,
     "PANW": 1793127600,
     "WMT": 1793204400,
-    "COST": 1798055100,
+    "COST": 1798058400,
     "SPY": 1793204400,
     "QQQ": 1793204400,
     "IWM": 1793204400,
-    "TSLA": 1798056300,
-    "NVDA": 1798056300,
+    "TSLA": 1798058400,
+    "NVDA": 1798058400,
     "AAPL": 1798056900,
-    "MSFT": 1798057800,
+    "MSFT": 1798058400,
     "AMZN": 1798056900,
     "GOOGL": 1793205600,
     "META": 1798056300,
     "AVGO": 1798056900,
-    "AMD": 1798057800,
+    "AMD": 1798058400,
     "NFLX": 1793205600,
     "ADBE": 1793199000,
     "INTC": 1793199000,
@@ -1191,15 +1191,15 @@
     "UNH": 1798055100,
     "JNJ": 1793202300,
     "LLY": 1793202300,
-    "GBP/USD": 1798057800,
-    "EUR/USD": 1798057800,
+    "GBP/USD": 1798058400,
+    "EUR/USD": 1798058400,
     "INO": 1793738700
   },
   "run_event": "watchdog",
-  "run_id": "51432437380",
+  "run_id": "51434552992",
   "market_session_open": true,
   "scan_diagnostics": {
-    "utc": "2026-12-23T20:36:35.882958+00:00",
+    "utc": "2026-12-23T20:47:59.559547+00:00",
     "universe_size": 18,
     "us_market_hours": true,
     "uk_market_hours": false,
@@ -1211,23 +1211,25 @@
       "MSFT",
       "XAU/USD",
       "EUR/USD",
-      "CRWD",
-      "JPM",
-      "XOM"
+      "COST",
+      "NVDA",
+      "TSLA"
     ],
     "outcomes": {
       "GBP/USD": "position_monitored",
       "AMD": "position_monitored",
       "MSFT": "position_monitored",
-      "EUR/USD": "fx_trend_not_confirmed",
-      "CRWD": "trend_not_confirmed",
-      "JPM": "trend_not_confirmed",
-      "XOM": "trend_not_confirmed",
+      "EUR/USD": "new_entries_closed",
+      "COST": "new_entries_closed",
+      "NVDA": "new_entries_closed",
+      "TSLA": "new_entries_closed",
       "XAU/USD": "entries_paused"
     },
     "new_paper_entries": [],
     "cfd_proxy_outcomes": {
       "AMD": "entries_paused",
+      "NVDA": "entries_paused",
+      "TSLA": "entries_paused",
       "XAU/USD": "entries_paused"
     },
     "early_watch": [],
@@ -1239,63 +1241,15 @@
       "MSFT",
       "XAU/USD",
       "EUR/USD",
-      "CRWD",
-      "JPM",
-      "XOM"
+      "COST",
+      "NVDA",
+      "TSLA"
     ],
     "stale_or_unavailable_checked": [],
     "cfd_proxy_balance_gbp": 995.85,
     "cfd_proxy_open_positions": 0
   },
   "scan_history": [
-    {
-      "utc": "2026-12-21T18:45:20.627959+00:00",
-      "universe_size": 18,
-      "us_market_hours": true,
-      "uk_market_hours": false,
-      "forex_market_hours": true,
-      "uk_feed_status": "outside_uk_session",
-      "checked": [
-        "GBP/USD",
-        "XAU/USD",
-        "EUR/USD",
-        "AVGO",
-        "PLTR",
-        "MU",
-        "CRWD",
-        "JPM"
-      ],
-      "outcomes": {
-        "GBP/USD": "position_monitored",
-        "EUR/USD": "fx_trend_not_confirmed",
-        "AVGO": "trend_not_confirmed",
-        "PLTR": "no_15bar_breakout",
-        "MU": "trend_not_confirmed",
-        "CRWD": "trend_not_confirmed",
-        "JPM": "no_15bar_breakout",
-        "XAU/USD": "entries_paused"
-      },
-      "new_paper_entries": [],
-      "cfd_proxy_outcomes": {
-        "XAU/USD": "entries_paused"
-      },
-      "early_watch": [],
-      "entries_today": 0,
-      "realized_pnl_today_gbp": 0,
-      "fresh_checked": [
-        "GBP/USD",
-        "XAU/USD",
-        "EUR/USD",
-        "AVGO",
-        "PLTR",
-        "MU",
-        "CRWD",
-        "JPM"
-      ],
-      "stale_or_unavailable_checked": [],
-      "cfd_proxy_balance_gbp": 995.85,
-      "cfd_proxy_open_positions": 0
-    },
     {
       "utc": "2026-12-21T18:56:24.164178+00:00",
       "universe_size": 18,
@@ -5371,6 +5325,57 @@
       "stale_or_unavailable_checked": [],
       "cfd_proxy_balance_gbp": 995.85,
       "cfd_proxy_open_positions": 0
+    },
+    {
+      "utc": "2026-12-23T20:47:59.559547+00:00",
+      "universe_size": 18,
+      "us_market_hours": true,
+      "uk_market_hours": false,
+      "forex_market_hours": true,
+      "uk_feed_status": "outside_uk_session",
+      "checked": [
+        "GBP/USD",
+        "AMD",
+        "MSFT",
+        "XAU/USD",
+        "EUR/USD",
+        "COST",
+        "NVDA",
+        "TSLA"
+      ],
+      "outcomes": {
+        "GBP/USD": "position_monitored",
+        "AMD": "position_monitored",
+        "MSFT": "position_monitored",
+        "EUR/USD": "new_entries_closed",
+        "COST": "new_entries_closed",
+        "NVDA": "new_entries_closed",
+        "TSLA": "new_entries_closed",
+        "XAU/USD": "entries_paused"
+      },
+      "new_paper_entries": [],
+      "cfd_proxy_outcomes": {
+        "AMD": "entries_paused",
+        "NVDA": "entries_paused",
+        "TSLA": "entries_paused",
+        "XAU/USD": "entries_paused"
+      },
+      "early_watch": [],
+      "entries_today": 3,
+      "realized_pnl_today_gbp": 0.4,
+      "fresh_checked": [
+        "GBP/USD",
+        "AMD",
+        "MSFT",
+        "XAU/USD",
+        "EUR/USD",
+        "COST",
+        "NVDA",
+        "TSLA"
+      ],
+      "stale_or_unavailable_checked": [],
+      "cfd_proxy_balance_gbp": 995.85,
+      "cfd_proxy_open_positions": 0
     }
   ],
   "uk_feed_status": "outside_uk_session",
@@ -5432,10 +5437,10 @@
       }
     ],
     "last_processed": {
-      "NVDA": 1798056300,
-      "TSLA": 1798056300,
-      "AMD": 1798057800,
-      "XAU/USD": 1798057800
+      "NVDA": 1798058400,
+      "TSLA": 1798058400,
+      "AMD": 1798058400,
+      "XAU/USD": 1798058400
     },
     "diagnostics": {},
     "single_test_request": {
@@ -5451,7 +5456,7 @@
     "execution": "SIMULATED_ONLY_NO_LEVERAGE_NO_BROKER_ORDERS",
     "separate_research_account": true,
     "starting_balance_gbp": 1000.0,
-    "latest_scan_utc": "2026-12-23T20:36:35.882958+00:00",
+    "latest_scan_utc": "2026-12-23T20:47:59.559547+00:00",
     "strategy": "ORB_5M",
     "entry_mode": "recurring_paper_sessions",
     "position_value_gbp": 1000.0,
