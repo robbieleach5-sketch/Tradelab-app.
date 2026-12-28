@@ -812,12 +812,12 @@
       "is_fresh": true
     },
     "AMZN": {
-      "date": "2026-12-28T17:50:00+00:00",
-      "close_usd": 273.49,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 274.125,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": false
+      "is_fresh": true
     },
     "GOOGL": {
       "date": "2026-10-28T16:40:00+00:00",
@@ -826,24 +826,24 @@
       "is_fresh": false
     },
     "META": {
-      "date": "2026-12-28T19:20:00+00:00",
-      "close_usd": 730.75,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 730.18,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
       "is_fresh": true
     },
     "AVGO": {
-      "date": "2026-12-28T18:45:00+00:00",
-      "close_usd": 400.9,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 401.205,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
-      "is_fresh": false
+      "is_fresh": true
     },
     "AMD": {
-      "date": "2026-12-28T19:20:00+00:00",
-      "close_usd": 478.085,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 477.57,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
@@ -982,8 +982,8 @@
       "is_fresh": false
     },
     "JPM": {
-      "date": "2026-12-28T19:20:00+00:00",
-      "close_usd": 311.39,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 311.58,
       "currency": "USD",
       "asset_class": "equity",
       "source": "Twelve Data 5-minute bars (limited-venue US feed)",
@@ -1112,16 +1112,16 @@
       "is_fresh": false
     },
     "GBP/USD": {
-      "date": "2026-12-28T19:20:00+00:00",
-      "close_usd": 1.27745,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 1.27741,
       "currency": "USD",
       "asset_class": "forex",
       "source": "Twelve Data 5-minute forex (indicative mid)",
       "is_fresh": true
     },
     "EUR/USD": {
-      "date": "2026-12-28T19:20:00+00:00",
-      "close_usd": 1.06727,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 1.06722,
       "currency": "USD",
       "asset_class": "forex",
       "source": "Twelve Data 5-minute forex (indicative mid)",
@@ -1136,8 +1136,8 @@
       "is_fresh": false
     },
     "XAU/USD": {
-      "date": "2026-12-28T19:20:00+00:00",
-      "close_usd": 3592.4131,
+      "date": "2026-12-28T19:30:00+00:00",
+      "close_usd": 3589.6937,
       "currency": "USD",
       "asset_class": "commodity",
       "source": "Twelve Data spot gold (indicative, not broker CFD)",
@@ -1186,7 +1186,7 @@
     "2026-12-28T18:25:00+00:00 META opened virtual long (5m)",
     "2026-12-28T19:10:00+00:00 AMD opened virtual long (5m)"
   ],
-  "updated_utc": "2026-12-28T19:26:53.227065+00:00",
+  "updated_utc": "2026-12-28T19:37:55.971797+00:00",
   "model": "Educational intraday 5-minute paper simulator; Twelve Data US limited-venue feed and optional licensed UK intraday feed, plus indicative forex mid prices. Proxy fills at observed candle closes; no live broker execution.",
   "assumptions": {
     "usd_per_gbp_fixed": 1.33,
@@ -1238,11 +1238,11 @@
     "NVDA": 1798481400,
     "AAPL": 1798482900,
     "MSFT": 1798485600,
-    "AMZN": 1798480200,
+    "AMZN": 1798486200,
     "GOOGL": 1793205600,
-    "META": 1798485600,
-    "AVGO": 1798483500,
-    "AMD": 1798485600,
+    "META": 1798486200,
+    "AVGO": 1798486200,
+    "AMD": 1798486200,
     "NFLX": 1793205600,
     "ADBE": 1793199000,
     "INTC": 1793199000,
@@ -1253,7 +1253,7 @@
     "SHOP": 1793200200,
     "COIN": 1793200200,
     "PYPL": 1793200200,
-    "JPM": 1798485600,
+    "JPM": 1798486200,
     "BAC": 1793201100,
     "GS": 1793201100,
     "MS": 1793201100,
@@ -1263,15 +1263,15 @@
     "UNH": 1798484100,
     "JNJ": 1793202300,
     "LLY": 1793202300,
-    "GBP/USD": 1798485600,
-    "EUR/USD": 1798485600,
+    "GBP/USD": 1798486200,
+    "EUR/USD": 1798486200,
     "INO": 1793738700
   },
   "run_event": "watchdog",
-  "run_id": "52368480354",
+  "run_id": "52370394685",
   "market_session_open": true,
   "scan_diagnostics": {
-    "utc": "2026-12-28T19:26:53.227065+00:00",
+    "utc": "2026-12-28T19:37:55.971797+00:00",
     "universe_size": 18,
     "us_market_hours": true,
     "uk_market_hours": false,
@@ -1284,8 +1284,8 @@
       "XAU/USD",
       "EUR/USD",
       "GBP/USD",
-      "TSLA",
-      "MSFT"
+      "AMZN",
+      "AVGO"
     ],
     "outcomes": {
       "JPM": "position_monitored",
@@ -1293,17 +1293,26 @@
       "AMD": "position_monitored",
       "EUR/USD": "fx_trend_not_confirmed",
       "GBP/USD": "fx_trend_not_confirmed",
-      "TSLA": "no_15bar_breakout",
-      "MSFT": "no_15bar_breakout",
+      "AMZN": "no_15bar_breakout",
+      "AVGO": "no_15bar_breakout",
       "XAU/USD": "entries_paused"
     },
     "new_paper_entries": [],
     "cfd_proxy_outcomes": {
       "AMD": "entries_paused",
-      "TSLA": "entries_paused",
       "XAU/USD": "entries_paused"
     },
-    "early_watch": [],
+    "early_watch": [
+      {
+        "ticker": "AVGO",
+        "bar_time_utc": "2026-12-28T19:30:00+00:00",
+        "currency": "USD",
+        "status": "near_resistance_research_only",
+        "trigger_price": 401.52,
+        "distance_to_trigger_pct": 0.079,
+        "volume_multiple": 1.38
+      }
+    ],
     "entries_today": 2,
     "realized_pnl_today_gbp": 1.3,
     "fresh_checked": [
@@ -1313,65 +1322,14 @@
       "XAU/USD",
       "EUR/USD",
       "GBP/USD",
-      "TSLA",
-      "MSFT"
+      "AMZN",
+      "AVGO"
     ],
     "stale_or_unavailable_checked": [],
     "cfd_proxy_balance_gbp": 995.85,
     "cfd_proxy_open_positions": 0
   },
   "scan_history": [
-    {
-      "utc": "2026-12-24T14:53:49.963207+00:00",
-      "universe_size": 18,
-      "us_market_hours": true,
-      "uk_market_hours": true,
-      "forex_market_hours": true,
-      "uk_feed_status": "awaiting_live_uk_data_entitlement",
-      "checked": [
-        "XAU/USD",
-        "EUR/USD",
-        "GBP/USD",
-        "NVDA",
-        "TSLA",
-        "AMD",
-        "AVGO",
-        "PLTR"
-      ],
-      "outcomes": {
-        "EUR/USD": "fx_no_breakout",
-        "GBP/USD": "fx_no_breakout",
-        "NVDA": "insufficient_breakout_volume",
-        "TSLA": "no_15bar_breakout",
-        "AMD": "no_15bar_breakout",
-        "AVGO": "no_15bar_breakout",
-        "PLTR": "no_15bar_breakout",
-        "XAU/USD": "stale_orb_entry"
-      },
-      "new_paper_entries": [],
-      "cfd_proxy_outcomes": {
-        "NVDA": "stale_orb_entry",
-        "TSLA": "stale_orb_entry",
-        "AMD": "stale_orb_entry",
-        "XAU/USD": "stale_orb_entry"
-      },
-      "early_watch": [],
-      "entries_today": 0,
-      "realized_pnl_today_gbp": 2.7,
-      "fresh_checked": [
-        "XAU/USD",
-        "EUR/USD",
-        "GBP/USD",
-        "NVDA",
-        "TSLA",
-        "AMD",
-        "AVGO",
-        "PLTR"
-      ],
-      "stale_or_unavailable_checked": [],
-      "cfd_proxy_balance_gbp": 995.85,
-      "cfd_proxy_open_positions": 0
-    },
     {
       "utc": "2026-12-24T15:04:53.288362+00:00",
       "universe_size": 18,
@@ -5308,6 +5266,65 @@
       "stale_or_unavailable_checked": [],
       "cfd_proxy_balance_gbp": 995.85,
       "cfd_proxy_open_positions": 0
+    },
+    {
+      "utc": "2026-12-28T19:37:55.971797+00:00",
+      "universe_size": 18,
+      "us_market_hours": true,
+      "uk_market_hours": false,
+      "forex_market_hours": true,
+      "uk_feed_status": "outside_uk_session",
+      "checked": [
+        "JPM",
+        "META",
+        "AMD",
+        "XAU/USD",
+        "EUR/USD",
+        "GBP/USD",
+        "AMZN",
+        "AVGO"
+      ],
+      "outcomes": {
+        "JPM": "position_monitored",
+        "META": "position_monitored",
+        "AMD": "position_monitored",
+        "EUR/USD": "fx_trend_not_confirmed",
+        "GBP/USD": "fx_trend_not_confirmed",
+        "AMZN": "no_15bar_breakout",
+        "AVGO": "no_15bar_breakout",
+        "XAU/USD": "entries_paused"
+      },
+      "new_paper_entries": [],
+      "cfd_proxy_outcomes": {
+        "AMD": "entries_paused",
+        "XAU/USD": "entries_paused"
+      },
+      "early_watch": [
+        {
+          "ticker": "AVGO",
+          "bar_time_utc": "2026-12-28T19:30:00+00:00",
+          "currency": "USD",
+          "status": "near_resistance_research_only",
+          "trigger_price": 401.52,
+          "distance_to_trigger_pct": 0.079,
+          "volume_multiple": 1.38
+        }
+      ],
+      "entries_today": 2,
+      "realized_pnl_today_gbp": 1.3,
+      "fresh_checked": [
+        "JPM",
+        "META",
+        "AMD",
+        "XAU/USD",
+        "EUR/USD",
+        "GBP/USD",
+        "AMZN",
+        "AVGO"
+      ],
+      "stale_or_unavailable_checked": [],
+      "cfd_proxy_balance_gbp": 995.85,
+      "cfd_proxy_open_positions": 0
     }
   ],
   "uk_feed_status": "outside_uk_session",
@@ -5371,8 +5388,8 @@
     "last_processed": {
       "NVDA": 1798481400,
       "TSLA": 1798485600,
-      "AMD": 1798485600,
-      "XAU/USD": 1798485600
+      "AMD": 1798486200,
+      "XAU/USD": 1798486200
     },
     "diagnostics": {},
     "single_test_request": {
@@ -5388,7 +5405,7 @@
     "execution": "SIMULATED_ONLY_NO_LEVERAGE_NO_BROKER_ORDERS",
     "separate_research_account": true,
     "starting_balance_gbp": 1000.0,
-    "latest_scan_utc": "2026-12-28T19:26:53.227065+00:00",
+    "latest_scan_utc": "2026-12-28T19:37:55.971797+00:00",
     "strategy": "ORB_5M",
     "entry_mode": "recurring_paper_sessions",
     "position_value_gbp": 1000.0,
@@ -5405,7 +5422,17 @@
     "status": "expired_without_entry",
     "execution": "SIMULATED_ONLY_CONDITIONAL_FRESH_DATA"
   },
-  "early_watchlist": [],
+  "early_watchlist": [
+    {
+      "ticker": "AVGO",
+      "bar_time_utc": "2026-12-28T19:30:00+00:00",
+      "currency": "USD",
+      "status": "near_resistance_research_only",
+      "trigger_price": 401.52,
+      "distance_to_trigger_pct": 0.079,
+      "volume_multiple": 1.38
+    }
+  ],
   "capital_summary": {
     "initial_virtual_funding_gbp": 1000.0,
     "additional_virtual_deposits_gbp": 0,
